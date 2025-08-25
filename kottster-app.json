@@ -1,0 +1,12 @@
+{
+  "id": "815f471f-4065-4a0e-a88b-5617fd51f173",
+  "meta": {
+    "name": "Admin Panel",
+    "icon": "https://fi.amanillah.com/_next/static/media/logo.b60fb236.svg"
+  },
+  "menuPageOrder": [
+    "users",
+    "post",
+    "dashboard"
+  ]
+}

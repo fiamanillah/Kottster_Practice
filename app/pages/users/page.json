@@ -1,0 +1,13 @@
+{
+    "version": "1.0",
+    "type": "table",
+    "title": "Users",
+    "hideInSidebar": false,
+    "icon": "users",
+    "config": {
+        "dataSource": "postgres_db_8tcfwv",
+        "fetchStrategy": "databaseTable",
+        "table": "User",
+        "allowInsert": true
+    }
+}

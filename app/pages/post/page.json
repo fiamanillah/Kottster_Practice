@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "type": "table",
+  "title": "Post",
+  "hideInSidebar": false,
+  "config": {
+    "dataSource": "postgres_db_8tcfwv",
+    "fetchStrategy": "databaseTable",
+    "table": "Post"
+  }
+}

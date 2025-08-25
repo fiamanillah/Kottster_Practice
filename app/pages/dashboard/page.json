@@ -1,0 +1,63 @@
+{
+  "version": "1.0",
+  "type": "dashboard",
+  "title": "Dashboard",
+  "hideInSidebar": true,
+  "config": {
+    "withDateRangePicker": true,
+    "cards": [
+      {
+        "key": "card_7qi4rw",
+        "fetchStrategy": "rawSqlQuery",
+        "type": "lineChart",
+        "dataSource": "postgres_db_8tcfwv",
+        "values": [
+          {
+            "alias": "total_posts",
+            "color": "#0245ff"
+          }
+        ],
+        "dataKeyAlias": "date",
+        "title": "Posts",
+        "sqlQuery": "SELECT DATE(\"createdAt\") as date, COUNT(*) as total_posts\nFROM \"Post\"\nGROUP BY DATE(\"createdAt\")\nORDER BY date;\n",
+        "span": "6"
+      },
+      {
+        "key": "card_7qi4rw",
+        "fetchStrategy": "rawSqlQuery",
+        "type": "lineChart",
+        "dataSource": "postgres_db_8tcfwv",
+        "values": [
+          {
+            "alias": "total_posts",
+            "color": "#0245ff"
+          }
+        ],
+        "dataKeyAlias": "date",
+        "title": "Posts",
+        "sqlQuery": "SELECT DATE(\"createdAt\") as date, COUNT(*) as total_posts\nFROM \"Post\"\nGROUP BY DATE(\"createdAt\")\nORDER BY date;\n",
+        "span": "6"
+      }
+    ],
+    "stats": [
+      {
+        "key": "stat_a0n2ri",
+        "fetchStrategy": "rawSqlQuery",
+        "type": "single",
+        "dataSource": "postgres_db_8tcfwv",
+        "title": "Users",
+        "sqlQuery": "SELECT COUNT(*) AS total_users FROM \"User\";",
+        "span": "3"
+      },
+      {
+        "key": "stat_a0n2ri",
+        "fetchStrategy": "rawSqlQuery",
+        "type": "single",
+        "dataSource": "postgres_db_8tcfwv",
+        "title": "Users",
+        "sqlQuery": "SELECT COUNT(*) AS total_users FROM \"User\";",
+        "span": "3"
+      }
+    ]
+  }
+}
